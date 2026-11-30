@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">KeyGate</string>
+    <string name="lock_title">Access Key Required</string>
+    <string name="lock_subtitle">Enter your verified key to unlock both inner modules</string>
+    <string name="unlock_duration_format">Unlock duration: %1$d hours</string>
+    <string name="enter_access_key">Enter Access Key</string>
+    <string name="unlock_app">Unlock App</string>
+    <string name="get_key">Get Key</string>
+    <string name="error_invalid_key">Invalid key. Please enter the correct key or tap Get Key.</string>
+    <string name="error_empty_key">Please enter an access key first.</string>
+    <string name="error_telegram_open">Unable to open Telegram link on this device.</string>
+    <string name="status_synced">Config synced</string>
+    <string name="status_offline_cache">Offline cache</string>
+    <string name="status_syncing">Syncing config…</string>
+    <string name="refresh_config_cd">Refresh remote key configuration</string>
+    <string name="toggle_key_visibility_cd">Toggle key visibility</string>
+    <string name="clear_key_cd">Clear access key</string>
+    <string name="vault_emblem_cd">KeyGate security vault emblem</string>
+
+    <string name="dashboard_title">Dashboard (2 Apps)</string>
+    <string name="lock_session_cd">Lock session</string>
+    <string name="session_unlocked_badge">Session Active • %1$d Hours</string>
+    <string name="session_remaining_label">Time remaining</string>
+    <string name="select_module_title">Select a Module</string>
+    <string name="select_module_subtitle">Your access pass grants entry to both standalone workspaces below.</string>
+
+    <string name="app_one_name">App 1</string>
+    <string name="open_app_one">Open App 1</string>
+    <string name="app_one_desc">Primary workspace module. Ready for your custom App 1 screens and logic.</string>
+    <string name="app_one_running">App 1 is running</string>
+    <string name="app_one_placeholder_hint">Replace AppOneScreen in AppModuleScreens.kt with your App 1 features.</string>
+
+    <string name="app_two_name">App 2</string>
+    <string name="open_app_two">Open App 2</string>
+    <string name="app_two_desc">Secondary extension module. Ready for your custom App 2 tools and views.</string>
+    <string name="app_two_running">App 2 is running</string>
+    <string name="app_two_placeholder_hint">Replace AppTwoScreen in AppModuleScreens.kt with your App 2 features.</string>
+
+    <string name="navigate_back_cd">Navigate back</string>
+    <string name="loading_gate">Checking access session…</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "KeyGate",
+  "description": "Access-key gated launcher with remote JSON config, timed session unlock, and dual module dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
